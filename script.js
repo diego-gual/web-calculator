@@ -27,7 +27,7 @@ function calcular(event) {
             break
     }
     
-    document.getElementById("resultado").textContent = resultado;
+    document.getElementById("resultado").textContent = resultado
 
 
 }
