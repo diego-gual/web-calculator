@@ -1,0 +1,124 @@
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+body {
+    font-family: Arial,;
+    background-color: #ffffff;
+    color: #222;
+    margin: 0;
+    font-size: 17px;
+}
+
+h1 {
+    font-size: 42px;
+    margin: 0;
+    color: white;
+}
+
+header {
+    background-color: #ff7b00;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header p {
+    color: black;
+    font-size: 18px;
+    margin-top: 8px;
+}
+
+main {
+    width: 90%;
+    max-width: 560px;
+    margin: 30px auto;
+}
+
+h2 {
+    font-size: 24px;
+    color: black;
+}
+
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px solid black;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 8px;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    font-size: 17px;
+    box-sizing: border-box;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 8px;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    font-size: 17px;
+    background-color: white;
+}
+
+input:focus, select:focus {
+    border-color: #ff7b00;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    background-color: #ff7b00;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: black;
+}
+
+output {
+    display: inline-block;
+    color: #000000;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 6px 18px;
+    border-radius: 6px;
+    min-width: 60px;
+    margin-left: 6px;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #ffffff;
+    margin: 35px 0;
+}
+
+strong {
+    color: #ff7b00;
+}
+
+section p {
+    line-height: 26px;
+}

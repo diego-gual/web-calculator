@@ -1,31 +1,70 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Calculadora Aritmética</title>
     <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <form onsubmit="calcular(event)" id="formulario">
-        <input id="num1" type="number" step="any" required>
-        <select id="operacion">
-            <option value="sumar">Sumar</option>
-            <option value="restar">Restar</option>
-            <option value="dividir">Dividir</option>
-            <option value="multiplicar">Multiplicar</option>
-        </select>
-        <input id="num2" type="number" step="any" required>
-        
-        <button type="submit">Resultado</button>
 
-  <output id="resultado"></output>
+    <header>
+        <h1>Calculadora Aritmética</h1>
+        <p>Suma, resta, divide y multiplica dos números.</p>
+    </header>
 
-  <p id="resultado">
-    
-  </p>
-  </p>
-</form>
+    <main>
+        <section>
+            <h2>Calcular:</h2>
+
+            <form onsubmit="calcular(event)" id="formulario">
+                <p>
+                    <label for="num1">Primer número:</label><br>
+                    <input id="num1" type="number" step="any" required>
+                </p>
+
+                <p>
+                    <label for="operacion">Operación:</label><br>
+                    <select id="operacion">
+                        <option value="sumar">Sumar</option>
+                        <option value="restar">Restar</option>
+                        <option value="dividir">Dividir</option>
+                        <option value="multiplicar">Multiplicar</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="num2">Segundo número:</label><br>
+                    <input id="num2" type="number" step="any" required>
+                </p>
+
+                <p>
+                    <button type="submit" style="font-family: Arial;">Resolver</button>
+                </p>
+            </form>
+        </section>
+
+        <section>
+            <h2>Resultado</h2>
+            <p><output id="resultado" form="formulario"></output></p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Sobre este proyecto</h2>
+            <p>
+                Este es un proyecto para mi portafolio, creado por
+                <strong>Juan Diego Gutiérrez Alvarado</strong>.
+                Lo hice para practicar HTML, JavaScript y CSS
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 Juan Diego Gutiérrez Alvarado</p>
+    </footer>
 
 </body>
 </html>
